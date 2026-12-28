@@ -1,0 +1,33 @@
+# Strictly ignore all game client binaries, copyrighted assets, saves, and keys
+*.apk
+*.xapk
+*.ipa
+*.ipk
+*.ab
+*.jks
+*.keystore
+*.dat
+*.bin
+*.png
+*.jpg
+*.mp4
+*.wav
+*.acb
+*.awb
+
+# User-supplied BYOA data directories
+android_cache/
+data/
+save/
+saves/
+scratch_java_save/
+
+# Build outputs
+build/
+out/
+dist/
+*.class
+*.jar
+*.dex
+.DS_Store
+Thumbs.db
